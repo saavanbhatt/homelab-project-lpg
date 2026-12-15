@@ -3,13 +3,8 @@ site_name: My Homelab
 site_description: Personal IT Infrastructure and Cybersecurity Portfolio
 site_author: Saavan Bhatt
 
-# Documentation files are stored in the repository root
-docs_dir: .
+docs_dir: docs
 site_dir: site
-
-# Exclude the GitHub repository readme from the website
-exclude_docs: |
-  README.md
 
 theme:
   name: material
