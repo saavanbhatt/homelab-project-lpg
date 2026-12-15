@@ -1,0 +1,44 @@
+
+site_name: My Homelab
+site_description: Personal IT Infrastructure and Cybersecurity Portfolio
+site_author: Saavan Bhatt
+
+# Documentation files are stored in the repository root
+docs_dir: .
+site_dir: site
+
+# Exclude the GitHub repository readme from the website
+exclude_docs: |
+  README.md
+
+theme:
+  name: material
+  features:
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - search.suggest
+    - search.highlight
+    - content.code.copy
+
+  palette:
+    - scheme: slate
+      primary: blue
+      accent: light blue
+
+nav:
+  - Home: index.md
+  - Infrastructure:
+      - Overview: infrastructure/index.md
+      - Hardware: infrastructure/hardware.md
+      - Virtualisation: infrastructure/virtualisation.md
+      - Network Architecture: infrastructure/network.md
+  - Systems Administration:
+      - Overview: systems/index.md
+      - Active Directory: systems/active-directory.md
+      - Group Policy: systems/group-policy.md
+      - File Services: systems/file-services.md
+  - Projects:
+      - AI Helpdesk: projects/ai-helpdesk.md
+      - Security Operations: projects/soc.md
+  - Technical Skills: skills.md
