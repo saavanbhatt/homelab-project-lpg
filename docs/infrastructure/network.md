@@ -6,6 +6,29 @@ The lab uses a dedicated, isolated network for the simulated business environmen
 
 The network connects the Proxmox hosts and the virtual machines running the simulated servers and client workstations.
 
+```mermaid
+flowchart TB
+    LAPTOP["Management laptop<br/>(outside server rack)"]
+
+    subgraph RACK["Server rack"]
+        SW{{"Switch"}}
+
+        subgraph PVE01
+            DC01["DC-01"]
+            WS01["WS-01"]
+        end
+
+        subgraph PVE02
+            FS01["FS-01"]
+            WS02["WS-02"]
+        end
+    end
+
+    LAPTOP --- SW
+    SW --- PVE01
+    SW --- PVE02
+```
+
 ## Core network services
 
 The Windows Server environment provides selected network services:
