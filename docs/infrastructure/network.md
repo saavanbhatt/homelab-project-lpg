@@ -12,13 +12,13 @@ flowchart LR
         direction LR
         subgraph PVE02
             direction TB
-            DC01["FS-01"]
-            WS01["WS-02"]
+            FS01["FS-01"]
+            WS02["WS-02"]
         end
         subgraph PVE01
             direction TB
-            FS01["DC-01"]
-            WS02["WS-01"]
+            DC01["DC-01"]
+            WS01["WS-01"]
         end
         SW{{"Switch"}}
     end
