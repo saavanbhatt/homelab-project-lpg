@@ -4,7 +4,6 @@ site_description: Independent simulated business IT infrastructure homelab
 site_author: Saavan Bhatt
 copyright: Copyright &copy; 2026 Saavan Bhatt
 
-Uncomment and edit these once you know your URLs
 site_url: https://saavanbhatt.github.io/homelab-project-lpg/
 repo_name: saavanbhatt/homelab-project-lpg
 repo_url: https://github.com/saavanbhatt/homelab-project-lpg
@@ -15,6 +14,8 @@ site_dir: site
 theme:
   name: material
   language: en
+  logo: assets/logo.svg
+  favicon: assets/favicon.svg
   font:
     text: Inter
     code: JetBrains Mono
@@ -23,20 +24,21 @@ theme:
   palette:
 
     - scheme: slate
-      primary: blue
-      accent: light blue
+      primary: custom
+      accent: custom
       toggle:
         icon: material/weather-sunny
         name: Switch to light mode
-  
+
     - scheme: default
-      primary: blue
-      accent: light blue
+      primary: custom
+      accent: custom
       toggle:
         icon: material/weather-night
         name: Switch to dark mode
   features:
 
+    - navigation.instant
     - navigation.tabs
     - navigation.sections
     - navigation.top
@@ -53,9 +55,20 @@ theme:
     - content.tabs.link
     - toc.follow
 
+extra_css:
+  - stylesheets/extra.css
+
+plugins:
+  - search
+
+extra:
+  social:
+    - icon: fontawesome/brands/github
+      link: https://github.com/saavanbhatt
+
 
 markdown_extensions:
-  - admonition 
+  - admonition
   - attr_list
   - md_in_html
   - tables
@@ -68,7 +81,7 @@ markdown_extensions:
   - pymdownx.snippets
   - pymdownx.superfences:
       custom_fences:
-        - name: mermaid  
+        - name: mermaid
           class: mermaid
           format: !!python/name:pymdownx.superfences.fence_code_format
   - pymdownx.tabbed:
