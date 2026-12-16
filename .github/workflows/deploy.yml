@@ -1,13 +1,17 @@
-
 name: Deploy Homelab Documentation
 
 on:
   push:
     branches:
       - main
-
+  workflow_dispatch:
 permissions:
   contents: write
+
+
+concurrency:
+  group: deploy-docs
+  cancel-in-progress: true
 
 jobs:
   deploy:
@@ -21,9 +25,11 @@ jobs:
         uses: actions/setup-python@v5
         with:
           python-version: "3.x"
+          cache: pip
+          cache-dependency-path: requirements.txt
 
-      - name: Install MkDocs Material
-        run: pip install mkdocs-material
+      - name: Install dependencies
+        run: pip install -r requirements.txt
 
       - name: Build and deploy website
         run: mkdocs gh-deploy --force
