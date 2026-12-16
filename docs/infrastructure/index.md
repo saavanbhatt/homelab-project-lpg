@@ -13,13 +13,13 @@ Each host provides compute, memory and local SSD storage for virtual machines su
 
 ```mermaid
 flowchart LR
-    subgraph PVE02
-        FS01[FS-01]
-        WS01[WS-02]
-    end
-    subgraph PVE02
+    subgraph PVE01
         DC01[DC-01]
         WS01[WS-01]
+    end
+    subgraph PVE02
+        FS01[FS-01]
+        WS02[WS-02]
     end
 ```
 
