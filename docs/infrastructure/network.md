@@ -24,8 +24,8 @@ flowchart LR
     end
     LAPTOP["Management laptop<br/>(outside server rack)"]
 
-    PVE01 --- SW
     PVE02 --- SW
+    PVE01 --- SW
     SW --- LAPTOP
 ```
 
