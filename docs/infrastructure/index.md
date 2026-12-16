@@ -11,18 +11,6 @@ Each host provides compute, memory and local SSD storage for virtual machines su
 | PVE01 | DC-01, WS-01 |
 | PVE02 | FS-01, WS-02 |
 
-```mermaid
-flowchart LR
-    subgraph PVE01
-        DC01[DC-01]
-        WS01[WS-01]
-    end
-    subgraph PVE02
-        FS01[FS-01]
-        WS02[WS-02]
-    end
-```
-
 An additional Debian virtual machine for the planned AI helpdesk is intended for future deployment. It is not currently part of the running environment.
 
 ## Design considerations
