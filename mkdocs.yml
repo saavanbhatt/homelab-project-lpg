@@ -1,0 +1,110 @@
+# ─────────────────────────────────────────────
+# Site information
+# ─────────────────────────────────────────────
+site_name: London Property Group | Homelab Project
+site_description: Independent simulated business IT infrastructure homelab
+site_author: Saavan Bhatt
+copyright: Copyright &copy; 2026 Saavan Bhatt
+
+# Uncomment and edit these once you know your URLs
+# site_url: https://saavanbhatt.github.io/homelab-project-lpg/
+# repo_name: saavanbhatt/homelab-project-lpg
+# repo_url: https://github.com/saavanbhatt/homelab-project-lpg
+
+docs_dir: docs
+site_dir: site
+
+# ─────────────────────────────────────────────
+# Theme
+# ─────────────────────────────────────────────
+theme:
+  name: material
+  language: en
+  font:
+    text: Inter
+    code: JetBrains Mono
+  icon:
+    repo: fontawesome/brands/github
+  palette:
+    # Dark mode (default)
+    - scheme: slate
+      primary: blue
+      accent: light blue
+      toggle:
+        icon: material/weather-sunny
+        name: Switch to light mode
+    # Light mode
+    - scheme: default
+      primary: blue
+      accent: light blue
+      toggle:
+        icon: material/weather-night
+        name: Switch to dark mode
+  features:
+    # Navigation
+    - navigation.tabs
+    - navigation.sections
+    - navigation.top
+    - navigation.indexes
+    - navigation.footer
+    - navigation.tracking
+    # Search
+    - search.suggest
+    - search.highlight
+    - search.share
+    # Content
+    - content.code.copy
+    - content.code.annotate
+    - content.tabs.link
+    - toc.follow
+
+# ─────────────────────────────────────────────
+# Markdown extensions
+# ─────────────────────────────────────────────
+markdown_extensions:
+  - admonition            # Callout boxes (!!! note, !!! warning)
+  - attr_list
+  - md_in_html
+  - tables
+  - toc:
+      permalink: true
+  - pymdownx.details
+  - pymdownx.highlight:
+      anchor_linenums: true
+  - pymdownx.inlinehilite
+  - pymdownx.snippets
+  - pymdownx.superfences:
+      custom_fences:
+        - name: mermaid   # Network and architecture diagrams
+          class: mermaid
+          format: !!python/name:pymdownx.superfences.fence_code_format
+  - pymdownx.tabbed:
+      alternate_style: true
+  - pymdownx.tasklist:
+      custom_checkbox: true
+  - pymdownx.emoji:
+      emoji_index: !!python/name:material.extensions.emoji.twemoji
+      emoji_generator: !!python/name:material.extensions.emoji.to_svg
+
+# ─────────────────────────────────────────────
+# Navigation
+# ─────────────────────────────────────────────
+nav:
+  - Home: index.md
+  - Project:
+      - Overview: project/index.md
+      - Objectives & Scope: project/objectives.md
+  - Infrastructure:
+      - Overview: infrastructure/index.md
+      - Hardware: infrastructure/hardware.md
+      - Virtualisation: infrastructure/virtualisation.md
+      - Network Architecture: infrastructure/network.md
+  - Systems:
+      - Overview: systems/index.md
+      - Active Directory: systems/active-directory.md
+      - Group Policy: systems/group-policy.md
+      - File Services: systems/file-services.md
+  - Development:
+      - AI Helpdesk: projects/ai-helpdesk.md
+      - Security Operations: projects/soc.md
+  - Technical Skills: skills.md
