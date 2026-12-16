@@ -9,14 +9,14 @@ The network connects the Proxmox hosts and the virtual machines running the simu
 ```mermaid
 flowchart LR
     subgraph RACK["Server rack"]
-        direction LR
+        direction TB
         subgraph PVE01
             direction TB
             DC01["DC-01"]
             WS01["WS-01"]
         end
         subgraph PVE02
-            direction TB
+            direction LR
             FS01["FS-01"]
             WS02["WS-02"]
         end
