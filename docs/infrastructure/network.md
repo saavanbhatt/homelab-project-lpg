@@ -10,22 +10,22 @@ The network connects the Proxmox hosts and the virtual machines running the simu
 flowchart LR
     subgraph RACK["Server rack"]
         direction LR
-        subgraph PVE02
-            direction TB
-            FS01["FS-01"]
-            WS02["WS-02"]
-        end
         subgraph PVE01
             direction TB
             DC01["DC-01"]
             WS01["WS-01"]
         end
+        subgraph PVE02
+            direction TB
+            FS01["FS-01"]
+            WS02["WS-02"]
+        end
         SW{{"Switch"}}
     end
     LAPTOP["Management laptop<br/>(outside server rack)"]
 
-    PVE02 --- SW
     PVE01 --- SW
+    PVE02 --- SW
     SW --- LAPTOP
 ```
 
