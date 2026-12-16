@@ -8,18 +8,18 @@ Each host provides compute, memory and local SSD storage for virtual machines su
 
 | Host | Virtual machines |
 |---|---|
-| PVE01 | DC-01, FS-01, WS-01 |
-| PVE02 | WS-02 |
+| PVE01 | DC-01, WS-01 |
+| PVE02 | FS-01, WS-02 |
 
 ```mermaid
 flowchart LR
-    subgraph PVE01
-        DC01[DC-01]
+    subgraph PVE02
         FS01[FS-01]
-        WS01[WS-01]
+        WS01[WS-02]
     end
     subgraph PVE02
-        WS02[WS-02]
+        DC01[DC-01]
+        WS01[WS-01]
     end
 ```
 
