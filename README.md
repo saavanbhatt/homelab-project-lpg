@@ -19,7 +19,7 @@ The documentation website is published using MkDocs Material and GitHub Pages.
 
 ## Documentation
 
-The site covers the project scope, physical hardware, Proxmox VE virtualisation, network architecture, Windows Server services, Active Directory, Group Policy and file services. Planned extensions include an AI-assisted helpdesk and SOC capabilities.
+The site covers the project scope, physical hardware, Proxmox VE virtualisation, network architecture, Windows Server services, Active Directory, Group Policy and file services. It also documents the custom AI-assisted IT helpdesk that simulates employees raising tickets for real lab faults. A SOC capability is planned.
 
 ## Disclaimer
 
