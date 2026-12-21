@@ -109,6 +109,9 @@ nav:
       - Group Policy: systems/group-policy.md
       - File Services: systems/file-services.md
   - Development:
-      - AI Helpdesk: projects/ai-helpdesk.md
+      - AI Helpdesk:
+          - Overview: projects/ai-helpdesk.md
+          - Simulator: projects/ai-helpdesk-simulator.md
+          - Security: projects/ai-helpdesk-security.md
       - Security Operations: projects/soc.md
   - Technical Skills: skills.md
