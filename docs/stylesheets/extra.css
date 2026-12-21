@@ -1,0 +1,457 @@
+/* ==========================================================================
+   London Property Group · Homelab Project
+   Visual polish for MkDocs Material. Styling only; no content lives here.
+   ========================================================================== */
+
+/* ---------- Brand colours ---------- */
+:root > * {
+  --md-primary-fg-color: #2563eb;
+  --md-primary-fg-color--light: #60a5fa;
+  --md-primary-fg-color--dark: #1d4ed8;
+  --md-primary-bg-color: #ffffff;
+  --md-primary-bg-color--light: rgba(255, 255, 255, 0.72);
+  --md-accent-fg-color: #0ea5e9;
+  --md-accent-fg-color--transparent: rgba(14, 165, 233, 0.1);
+  --md-accent-bg-color: #ffffff;
+  --md-accent-bg-color--light: rgba(255, 255, 255, 0.7);
+
+  --lpg-radius: 0.75rem;
+  --lpg-border: rgba(15, 23, 42, 0.1);
+  --lpg-surface: #f8fafc;
+  --lpg-header: linear-gradient(100deg, #1e3a8a 0%, #2563eb 55%, #0284c7 100%);
+  --lpg-hero: radial-gradient(60rem 18rem at 0% 0%, rgba(37, 99, 235, 0.14), transparent 60%),
+    radial-gradient(40rem 16rem at 100% 100%, rgba(14, 165, 233, 0.12), transparent 60%),
+    #ffffff;
+  --lpg-gradient-text: linear-gradient(100deg, #1d4ed8, #0284c7);
+  --lpg-shadow: 0 1px 2px rgba(15, 23, 42, 0.06), 0 8px 24px -12px rgba(15, 23, 42, 0.18);
+  --lpg-shadow-hover: 0 2px 4px rgba(15, 23, 42, 0.08), 0 14px 32px -12px rgba(37, 99, 235, 0.35);
+}
+
+[data-md-color-scheme="slate"] {
+  --md-hue: 222;
+  --md-default-bg-color: #0b1120;
+  --md-default-bg-color--light: rgba(11, 17, 32, 0.54);
+  --md-default-bg-color--lighter: rgba(11, 17, 32, 0.26);
+  --md-default-bg-color--lightest: rgba(11, 17, 32, 0.07);
+  --md-code-bg-color: #111a2e;
+  --md-footer-bg-color: #080d19;
+  --md-footer-bg-color--dark: #060a14;
+  --md-accent-fg-color: #38bdf8;
+  --md-typeset-a-color: #60a5fa;
+
+  --lpg-border: rgba(148, 163, 184, 0.16);
+  --lpg-surface: #111a2e;
+  --lpg-header: linear-gradient(100deg, #0a1020 0%, #10204a 55%, #0b3050 100%);
+  --lpg-hero: radial-gradient(60rem 18rem at 0% 0%, rgba(37, 99, 235, 0.28), transparent 60%),
+    radial-gradient(40rem 16rem at 100% 100%, rgba(14, 165, 233, 0.2), transparent 60%),
+    #0f172a;
+  --lpg-gradient-text: linear-gradient(100deg, #93c5fd, #38bdf8);
+  --lpg-shadow: 0 1px 2px rgba(0, 0, 0, 0.4), 0 10px 28px -14px rgba(0, 0, 0, 0.7);
+  --lpg-shadow-hover: 0 2px 4px rgba(0, 0, 0, 0.5), 0 14px 32px -12px rgba(56, 189, 248, 0.28);
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+/* ---------- Header and tabs ---------- */
+.md-header,
+.md-tabs {
+  background: var(--lpg-header);
+}
+
+.md-header {
+  box-shadow: none;
+}
+
+.md-header[data-md-state="shadow"] {
+  box-shadow: 0 4px 24px rgba(2, 6, 23, 0.35);
+}
+
+.md-header__title {
+  font-weight: 600;
+  letter-spacing: 0.01em;
+}
+
+.md-tabs__link {
+  opacity: 0.78;
+  font-weight: 500;
+  transition: opacity 0.15s ease;
+}
+
+.md-tabs__link:hover,
+.md-tabs__item--active .md-tabs__link {
+  opacity: 1;
+}
+
+.md-tabs__item--active {
+  box-shadow: inset 0 -2px 0 #7dd3fc;
+}
+
+.md-search__form {
+  border-radius: 999px;
+}
+
+/* ---------- Sidebar navigation ---------- */
+.md-nav__link {
+  transition: color 0.15s ease;
+}
+
+.md-nav--primary .md-nav__title,
+.md-nav__item--section > .md-nav__link {
+  font-weight: 600;
+}
+
+.md-nav__item .md-nav__link--active {
+  font-weight: 600;
+}
+
+/* ---------- Typography ---------- */
+.md-typeset {
+  font-size: 0.8rem;
+  line-height: 1.7;
+}
+
+.md-typeset h1 {
+  font-weight: 800;
+  letter-spacing: -0.02em;
+  color: var(--md-default-fg-color);
+  margin-bottom: 0.6em;
+}
+
+.md-typeset h2 {
+  color: var(--md-default-fg-color);
+  font-weight: 700;
+  letter-spacing: -0.01em;
+  margin: 2.2em 0 0.8em;
+  padding-bottom: 0.35em;
+  border-bottom: 1px solid var(--lpg-border);
+}
+
+.md-typeset h3 {
+  color: var(--md-default-fg-color);
+  font-weight: 650;
+  letter-spacing: -0.005em;
+}
+
+.md-typeset a {
+  text-underline-offset: 0.18em;
+}
+
+.md-typeset hr {
+  border-bottom: 1px solid var(--lpg-border);
+}
+
+.md-typeset ul li,
+.md-typeset ol li {
+  margin-bottom: 0.3em;
+}
+
+.md-typeset ::marker {
+  color: var(--md-accent-fg-color);
+}
+
+.md-typeset code {
+  border-radius: 0.35rem;
+  padding: 0.1em 0.4em;
+}
+
+/* ---------- Tables ---------- */
+.md-typeset__table {
+  display: block;
+  width: 100%;
+}
+
+.md-typeset table:not([class]) {
+  display: table;
+  width: 100%;
+  font-size: 0.74rem;
+  border: 1px solid var(--lpg-border);
+  border-radius: var(--lpg-radius);
+  box-shadow: var(--lpg-shadow);
+  overflow: hidden;
+}
+
+.md-typeset table:not([class]) th {
+  background: var(--lpg-surface);
+  font-weight: 650;
+  color: var(--md-default-fg-color);
+  padding: 0.85em 1.1em;
+  border-bottom: 1px solid var(--lpg-border);
+  white-space: nowrap;
+}
+
+.md-typeset table:not([class]) td {
+  padding: 0.8em 1.1em;
+  border-top: 1px solid var(--lpg-border);
+  vertical-align: middle;
+}
+
+.md-typeset table:not([class]) tbody tr {
+  transition: background-color 0.15s ease;
+}
+
+.md-typeset table:not([class]) tbody tr:hover {
+  background: var(--md-accent-fg-color--transparent);
+}
+
+/* ---------- Admonitions ---------- */
+.md-typeset .admonition,
+.md-typeset details {
+  border-radius: var(--lpg-radius);
+  border-width: 0 0 0 0.25rem;
+  box-shadow: var(--lpg-shadow);
+  font-size: 0.78rem;
+}
+
+.md-typeset .admonition > :last-child,
+.md-typeset details > :last-child {
+  margin-bottom: 0.6rem;
+}
+
+/* ---------- Cards ---------- */
+.md-typeset .grid.cards > ul > li,
+.md-typeset .grid.cards > ol > li,
+.md-typeset .grid > .admonition {
+  border: 1px solid var(--lpg-border);
+  border-radius: var(--lpg-radius);
+  box-shadow: var(--lpg-shadow);
+  background: var(--md-default-bg-color);
+  transition: transform 0.18s ease, box-shadow 0.18s ease, border-color 0.18s ease;
+}
+
+.md-typeset .grid.cards > ul > li:hover,
+.md-typeset .grid.cards > ol > li:hover {
+  transform: translateY(-3px);
+  border-color: var(--md-accent-fg-color);
+  box-shadow: var(--lpg-shadow-hover);
+}
+
+.md-typeset .grid.cards > ul > li > hr {
+  margin: 0.7em 0;
+}
+
+.md-typeset .grid.cards .twemoji,
+.md-typeset .grid.cards .lg.middle {
+  color: var(--md-accent-fg-color);
+}
+
+/* Side-by-side admonitions keep their coloured edge, but don't lift */
+.md-typeset .grid > .admonition {
+  border-width: 1px 1px 1px 0.25rem;
+  margin: 0;
+}
+
+/* "Project at a glance": three across, last card full width */
+.md-typeset .grid.cards.glance > ul > li {
+  padding: 0.9rem 1.1rem;
+}
+
+.md-typeset .grid.cards.glance > ul > li > p:first-child {
+  margin-top: 0;
+  margin-bottom: 0.2rem;
+}
+
+.md-typeset .grid.cards.glance > ul > li > p:last-child {
+  margin-bottom: 0;
+}
+
+@media screen and (min-width: 60em) {
+  .md-typeset .grid.cards.glance {
+    grid-template-columns: repeat(3, 1fr);
+  }
+  .md-typeset .grid.cards.glance > ul > li:last-child {
+    grid-column: 1 / -1;
+  }
+}
+
+/* Navigation tiles: whole tile is clickable */
+.md-typeset .grid.cards.tiles > ul > li {
+  position: relative;
+  text-align: center;
+  padding: 1.1rem 0.8rem;
+}
+
+.md-typeset .grid.cards.tiles > ul > li > p {
+  margin: 0;
+}
+
+.md-typeset .grid.cards.tiles > ul > li .lg.middle {
+  display: block;
+  margin: 0 auto 0.45rem;
+}
+
+.md-typeset .grid.cards.tiles > ul > li a {
+  word-break: normal;
+  overflow-wrap: normal;
+  hyphens: none;
+  font-weight: 650;
+  color: var(--md-default-fg-color);
+}
+
+.md-typeset .grid.cards.tiles > ul > li a::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+}
+
+@media screen and (min-width: 60em) {
+  .md-typeset .grid.cards.tiles {
+    grid-template-columns: repeat(5, 1fr);
+    gap: 0.6rem;
+  }
+  .md-typeset .grid.cards.tiles > ul > li {
+    padding: 1rem 0.3rem;
+  }
+  .md-typeset .grid.cards.tiles > ul > li a {
+    font-size: 0.68rem;
+  }
+}
+
+/* Skills page: keep nested lists tidy inside cards */
+.md-typeset .grid.cards.skills > ul > li ul {
+  margin-top: 0;
+  margin-bottom: 0;
+}
+
+.md-typeset .grid.cards.skills > ul > li li {
+  margin-bottom: 0.25em;
+}
+
+@media screen and (min-width: 60em) {
+  .md-typeset .grid.cards.skills {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* ---------- Home page hero ---------- */
+.md-typeset .lpg-hero {
+  position: relative;
+  margin: 0 0 2rem;
+  padding: 2.2rem 2.2rem 1.6rem;
+  border: 1px solid var(--lpg-border);
+  border-radius: 1.1rem;
+  background: var(--lpg-hero);
+  box-shadow: var(--lpg-shadow);
+}
+
+.md-typeset .lpg-hero h1 {
+  margin: 0 0 0.2em;
+  font-size: 2.5em;
+  background: var(--lpg-gradient-text);
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  color: transparent;
+}
+
+.md-typeset .lpg-hero h2 {
+  margin: 0 0 1rem;
+  padding: 0;
+  border: 0;
+  font-size: 1.25em;
+  font-weight: 600;
+  color: var(--md-default-fg-color--light);
+}
+
+.md-typeset .lpg-hero p {
+  max-width: 44rem;
+  font-size: 0.9rem;
+  margin-bottom: 0.4rem;
+}
+
+.md-typeset .lpg-hero .headerlink {
+  display: none;
+}
+
+@media screen and (max-width: 44.9375em) {
+  .md-typeset .lpg-hero {
+    padding: 1.4rem 1.2rem 1rem;
+    border-radius: 0.9rem;
+  }
+  .md-typeset .lpg-hero h1 {
+    font-size: 1.9em;
+  }
+  .md-typeset .lpg-hero h2 {
+    font-size: 1.05em;
+  }
+  .md-typeset .lpg-hero p {
+    font-size: 0.8rem;
+  }
+}
+
+/* ---------- Status badges ---------- */
+.status {
+  display: inline-block;
+  padding: 0.12rem 0.65rem;
+  border-radius: 999px;
+  font-size: 0.68rem;
+  font-weight: 650;
+  letter-spacing: 0.02em;
+  line-height: 1.6;
+  vertical-align: middle;
+  white-space: nowrap;
+  border: 1px solid transparent;
+}
+
+.status::before {
+  content: "";
+  display: inline-block;
+  width: 0.45rem;
+  height: 0.45rem;
+  margin-right: 0.4rem;
+  border-radius: 50%;
+  background: currentColor;
+}
+
+.status--planned {
+  color: #b45309;
+  background: rgba(245, 158, 11, 0.12);
+  border-color: rgba(245, 158, 11, 0.4);
+}
+
+.status--deployed {
+  color: #047857;
+  background: rgba(16, 185, 129, 0.12);
+  border-color: rgba(16, 185, 129, 0.4);
+}
+
+[data-md-color-scheme="slate"] .status--planned {
+  color: #fbbf24;
+  background: rgba(245, 158, 11, 0.14);
+}
+
+[data-md-color-scheme="slate"] .status--deployed {
+  color: #34d399;
+  background: rgba(16, 185, 129, 0.14);
+}
+
+/* ---------- Diagrams ---------- */
+.md-typeset .mermaid {
+  display: flex;
+  justify-content: center;
+  padding: 1.2rem 1rem;
+  margin: 1rem 0;
+  border: 1px solid var(--lpg-border);
+  border-radius: var(--lpg-radius);
+  background: var(--lpg-surface);
+}
+
+/* ---------- Footer ---------- */
+.md-footer-meta {
+  background: var(--md-footer-bg-color--dark);
+}
+
+/* ---------- Respect reduced motion ---------- */
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+  .md-typeset .grid.cards > ul > li,
+  .md-typeset .grid.cards > ol > li {
+    transition: none;
+  }
+  .md-typeset .grid.cards > ul > li:hover {
+    transform: none;
+  }
+}
